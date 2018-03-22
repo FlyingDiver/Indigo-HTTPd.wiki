@@ -9,4 +9,4 @@ This [Indigo](http://www.indigodomo.com/) plugin provides an http/https server i
 3. Configure the plugin
 4. Enter a username and password.  These are ONLY used for the plugin.  Do NOT use your Indigo or IFTTT logins.
 5. Enter port number(s).  The defaults should work.  Change them if you want.  They must be > 1024 and not used by anything else on your Indigo server or your router.
-6. If you're enabling HTTPS, you need a certificate file.  See [Configuring HTTPS].
+6. If you're enabling HTTPS, you need a certificate file.  See [Using HTTPS].
