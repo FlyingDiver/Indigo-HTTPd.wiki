@@ -7,6 +7,6 @@ This [Indigo](http://www.indigodomo.com/) plugin provides an http/https server i
 1. Download latest release [here](https://github.com/FlyingDiver/Indigo-HTTPd/releases) or from the [Indigo Plugin Store](http://www.indigodomo.com/pluginstore/).
 2. Follow [standard plugin installation process](http://wiki.indigodomo.com/doku.php?id=indigo_7_documentation:getting_started#installing_plugins_configuring_plugin_settings_permanently_removing_plugins).
 3. Configure the plugin
-3a. Enter a username and password.  These are ONLY used for the plugin.  Do NOT use your Indigo or IFTTT logins.
-3b. Enter port numbers.
-
+4. Enter a username and password.  These are ONLY used for the plugin.  Do NOT use your Indigo or IFTTT logins.
+5. Enter port number(s).  The defaults should work.  Change them if you want.  They must be > 1024 and not used by anything else on your Indigo server or your router.
+6. If you're enabling HTTPS, you need a certificate file.  See [Configuring HTTPS].
