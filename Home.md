@@ -10,6 +10,6 @@ This [Indigo](http://www.indigodomo.com/) plugin provides an http/https server i
 4. Enter a username and password.  These are ONLY used for the plugin.  Do NOT use your Indigo or IFTTT logins.
 5. Enter port number(s).  The defaults should work.  Change them if you want.  They must be > 1024 and not used by anything else on your Indigo server or your router.
 6. If you're enabling HTTPS, you need a certificate file.  See [[Using HTTPS]].
-7. Set up port forwarding on your router to forward the selected ports to your Indigo server.
+7. Set up port forwarding on your router to forward the selected ports to your Indigo server.  The internal port(s) must match the port(s) configured in the plugin (step 5).  The external ports can be different - those will be used in the [IFTTT Webhooks]].
 
 For instructions on setting up IFTTT, see [[IFTTT Webhooks]]
