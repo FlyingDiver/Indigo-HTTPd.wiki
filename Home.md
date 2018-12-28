@@ -13,3 +13,5 @@ This [Indigo](http://www.indigodomo.com/) plugin provides an http/https server i
 7. Set up port forwarding on your router to forward the selected ports to your Indigo server.  The internal port(s) must match the port(s) configured in the plugin (step 5).  The external ports can be different - those will be used in the [[IFTTT Webhooks]].
 
 For instructions on setting up IFTTT, see [[IFTTT Webhooks]]
+
+Starting with release 1.3.0, the plugin supports both GET and POST methods.  When a POST call is processed, the payload of the POST request is broadcast using `       indigo.server.broadcastToSubscribers(u"httpd_post_payload", payload)`
