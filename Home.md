@@ -14,4 +14,6 @@ This [Indigo](http://www.indigodomo.com/) plugin provides an http/https server i
 
 For instructions on setting up IFTTT, see [[IFTTT Webhooks]]
 
-Starting with release 1.3.0, the plugin supports both GET and POST methods.  When a POST call is processed, the payload of the POST request is broadcast using `       indigo.server.broadcastToSubscribers(u"httpd_post_payload", payload)`
+Starting with release 1.3.0, the plugin supports both GET and POST methods.  When a POST call is processed, the payload of the POST request is broadcast: `indigo.server.broadcastToSubscribers(u"httpd_post_payload", payload)` This allows other plugins (or background Python scripts) to use the HTTPd plugin to receive HTTP requests.
+
+See the "Broadcast and subscribe interprocess communication" section of https://forums.indigodomo.com/viewtopic.php?f=2&t=17039#p126067 for more info.
