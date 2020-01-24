@@ -1,5 +1,5 @@
 To use the HTTPS protocol, the plugin has to have a certificate file.  
-# Self-Signed Certificate
+## Self-Signed Certificate
 
 To create a self-signed certificate file, run this command in a Terminal session:
 
